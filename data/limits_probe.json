@@ -1,0 +1,57 @@
+{
+  "run_at": "2026-12-09T23:23:31+00:00",
+  "max_per_model": 20,
+  "max_total": 40,
+  "seconds_between_requests": 4.0,
+  "models": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "requests_sent": 20,
+      "accepted": 20,
+      "stopped_because": "reached the request cap",
+      "hit_429": false,
+      "limits_hit": [],
+      "retry_delay": null,
+      "average_seconds": 0.46,
+      "slowest_seconds": 0.86,
+      "tokens": {
+        "prompt": 140,
+        "reply": 20,
+        "thinking": 0,
+        "total": 160
+      }
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "requests_sent": 1,
+      "accepted": 0,
+      "stopped_because": "HTTP 503",
+      "hit_429": false,
+      "limits_hit": [],
+      "retry_delay": null,
+      "average_seconds": null,
+      "slowest_seconds": null,
+      "tokens": {
+        "prompt": 0,
+        "reply": 0,
+        "thinking": 0,
+        "total": 0
+      },
+      "thinking_comparison": {
+        "default": {
+          "requests": 0,
+          "average_seconds": null,
+          "slowest_seconds": null,
+          "average_thinking_tokens": null
+        },
+        "low": {
+          "requests": 0,
+          "average_seconds": null,
+          "slowest_seconds": null,
+          "average_thinking_tokens": null
+        },
+        "problem": null
+      }
+    }
+  ]
+}
